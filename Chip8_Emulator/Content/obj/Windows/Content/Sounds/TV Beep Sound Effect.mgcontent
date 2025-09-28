@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SourceFile>C:/Users/PC/Documents/Practice Programming/C#/Chip8_Emulator/Chip8_Emulator/Content/Sounds/TV Beep Sound Effect.mp3</SourceFile>
+  <SourceTime>2020-06-15T21:49:08.0267749+08:00</SourceTime>
+  <DestFile>C:/Users/PC/Documents/Practice Programming/C#/Chip8_Emulator/Chip8_Emulator/Content/bin/Windows/Content/Sounds/TV Beep Sound Effect.xnb</DestFile>
+  <DestTime>2020-06-15T22:13:39.0549129+08:00</DestTime>
+  <Importer>Mp3Importer</Importer>
+  <ImporterTime>2018-09-24T05:55:52+08:00</ImporterTime>
+  <Processor>SongProcessor</Processor>
+  <ProcessorTime>2018-09-24T05:55:52+08:00</ProcessorTime>
+  <Parameters>
+    <Key>Quality</Key>
+    <Value>Best</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput>
+    <string>C:/Users/PC/Documents/Practice Programming/C#/Chip8_Emulator/Chip8_Emulator/Content/bin/Windows/Content/Sounds/TV Beep Sound Effect.wma</string>
+  </BuildOutput>
+</PipelineBuildEvent>

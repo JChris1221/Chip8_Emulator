@@ -1,0 +1,26 @@
+C:\Users\PC\Documents\Practice Programming\C#\Chip8_Emulator\Chip8_Emulator\bin\Windows\x86\Release\Content\Font\Arial.xnb
+C:\Users\PC\Documents\Practice Programming\C#\Chip8_Emulator\Chip8_Emulator\bin\Windows\x86\Release\Chip8_Emulator.exe
+C:\Users\PC\Documents\Practice Programming\C#\Chip8_Emulator\Chip8_Emulator\bin\Windows\x86\Release\Chip8_Emulator.pdb
+C:\Users\PC\Documents\Practice Programming\C#\Chip8_Emulator\Chip8_Emulator\bin\Windows\x86\Release\MonoGame.Framework.dll
+C:\Users\PC\Documents\Practice Programming\C#\Chip8_Emulator\Chip8_Emulator\bin\Windows\x86\Release\SharpDX.MediaFoundation.dll
+C:\Users\PC\Documents\Practice Programming\C#\Chip8_Emulator\Chip8_Emulator\bin\Windows\x86\Release\SharpDX.dll
+C:\Users\PC\Documents\Practice Programming\C#\Chip8_Emulator\Chip8_Emulator\bin\Windows\x86\Release\SharpDX.XAudio2.dll
+C:\Users\PC\Documents\Practice Programming\C#\Chip8_Emulator\Chip8_Emulator\bin\Windows\x86\Release\SharpDX.DXGI.dll
+C:\Users\PC\Documents\Practice Programming\C#\Chip8_Emulator\Chip8_Emulator\bin\Windows\x86\Release\SharpDX.Direct3D11.dll
+C:\Users\PC\Documents\Practice Programming\C#\Chip8_Emulator\Chip8_Emulator\bin\Windows\x86\Release\SharpDX.Direct2D1.dll
+C:\Users\PC\Documents\Practice Programming\C#\Chip8_Emulator\Chip8_Emulator\bin\Windows\x86\Release\SharpDX.XInput.dll
+C:\Users\PC\Documents\Practice Programming\C#\Chip8_Emulator\Chip8_Emulator\bin\Windows\x86\Release\MonoGame.Framework.xml
+C:\Users\PC\Documents\Practice Programming\C#\Chip8_Emulator\Chip8_Emulator\bin\Windows\x86\Release\SharpDX.MediaFoundation.xml
+C:\Users\PC\Documents\Practice Programming\C#\Chip8_Emulator\Chip8_Emulator\bin\Windows\x86\Release\SharpDX.xml
+C:\Users\PC\Documents\Practice Programming\C#\Chip8_Emulator\Chip8_Emulator\bin\Windows\x86\Release\SharpDX.XAudio2.xml
+C:\Users\PC\Documents\Practice Programming\C#\Chip8_Emulator\Chip8_Emulator\bin\Windows\x86\Release\SharpDX.DXGI.xml
+C:\Users\PC\Documents\Practice Programming\C#\Chip8_Emulator\Chip8_Emulator\bin\Windows\x86\Release\SharpDX.Direct3D11.xml
+C:\Users\PC\Documents\Practice Programming\C#\Chip8_Emulator\Chip8_Emulator\bin\Windows\x86\Release\SharpDX.Direct2D1.xml
+C:\Users\PC\Documents\Practice Programming\C#\Chip8_Emulator\Chip8_Emulator\bin\Windows\x86\Release\SharpDX.XInput.xml
+C:\Users\PC\Documents\Practice Programming\C#\Chip8_Emulator\Chip8_Emulator\obj\x86\Release\Chip8_Emulator.exe
+C:\Users\PC\Documents\Practice Programming\C#\Chip8_Emulator\Chip8_Emulator\obj\x86\Release\Chip8_Emulator.pdb
+C:\Users\PC\Documents\Practice Programming\C#\Chip8_Emulator\Chip8_Emulator\bin\Windows\x86\Release\Content\Sounds\FlatBeep.wma
+C:\Users\PC\Documents\Practice Programming\C#\Chip8_Emulator\Chip8_Emulator\bin\Windows\x86\Release\Content\Sounds\FlatBeep.xnb
+C:\Users\PC\Documents\Practice Programming\C#\Chip8_Emulator\Chip8_Emulator\bin\Windows\x86\Release\Content\Sounds\TV Beep Sound Effect.wma
+C:\Users\PC\Documents\Practice Programming\C#\Chip8_Emulator\Chip8_Emulator\bin\Windows\x86\Release\Content\Sounds\TV Beep Sound Effect.xnb
+C:\Users\PC\Documents\Practice Programming\C#\Chip8_Emulator\Chip8_Emulator\obj\x86\Release\Chip8_Emulator.csprojResolveAssemblyReference.cache
